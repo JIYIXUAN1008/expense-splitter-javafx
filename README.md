@@ -1,7 +1,7 @@
 # 費用拆分器-javafx
 
 ## 介面預覽
-![JavaFX 介面預覽](images/preview.png)
+![JavaFX 介面預覽](image/expense splitter.png)
 
 ## 核心功能
 - **新增支出**：輸入項目名稱、整數金額與分類，資料會存到本機 `expenses.csv`
