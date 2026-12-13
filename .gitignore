@@ -1,0 +1,6 @@
+target/
+build/
+dist/
+*.class
+expenses.csv
+.DS_Store

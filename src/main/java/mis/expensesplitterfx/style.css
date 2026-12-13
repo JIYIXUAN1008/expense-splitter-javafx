@@ -1,0 +1,199 @@
+/* 全局背景與字體：柔和奶油白底色 + 清楚字距 */
+.root {
+    -fx-font-family: "Microsoft JhengHei", "PingFang TC", "Noto Sans TC", sans-serif;
+    -fx-background-color: linear-gradient(to bottom right, #F8F5F0, #EFEAE2);
+}
+
+/* 頂部標題卡片：左邊加一條森林綠強調線，更有設計感 */
+.header-card {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 14;
+    -fx-border-color: #E5DDD2;
+    -fx-border-width: 1 1 1 5;
+    -fx-border-radius: 14;
+    -fx-padding: 16 20 16 20;
+    -fx-effect: dropshadow(gaussian, rgba(43, 41, 39, 0.06), 12, 0.15, 0, 3);
+}
+
+.app-title {
+    -fx-font-size: 21px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #242220;
+}
+
+.app-subtitle {
+    -fx-font-size: 12.5px;
+    -fx-text-fill: #756E65;
+}
+
+/* 一般內容卡片：柔和陰影 + 圓角 */
+.card {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 14;
+    -fx-border-color: #E6DFD5;
+    -fx-border-width: 1;
+    -fx-border-radius: 14;
+    -fx-padding: 16 18 16 18;
+    -fx-effect: dropshadow(gaussian, rgba(43, 41, 39, 0.05), 10, 0.12, 0, 2);
+}
+
+.section-title {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2B2927;
+}
+
+.field-label {
+    -fx-font-size: 12.5px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #4A453F;
+}
+
+/* 輸入框與下拉選單：圓角、內距充足，點進去時邊框變深綠 */
+.text-field, .combo-box {
+    -fx-background-color: #FCFBF9;
+    -fx-border-color: #D8CFC3;
+    -fx-border-width: 1.2;
+    -fx-border-radius: 9;
+    -fx-background-radius: 9;
+    -fx-padding: 7 11 7 11;
+    -fx-font-size: 13px;
+    -fx-text-fill: #242220;
+}
+
+.text-field:focused, .combo-box:focused {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #3F6B58;
+    -fx-effect: dropshadow(gaussian, rgba(63, 107, 88, 0.18), 6, 0.2, 0, 0);
+}
+
+/* 主按鈕（森林綠）：懸停變深、按下去微縮 */
+.btn-primary {
+    -fx-background-color: #3F6B58;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+    -fx-background-radius: 9;
+    -fx-padding: 8 18 8 18;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(63, 107, 88, 0.22), 6, 0.15, 0, 2);
+}
+
+.btn-primary:hover {
+    -fx-background-color: #325747;
+}
+
+.btn-primary:pressed {
+    -fx-background-color: #274538;
+    -fx-scale-x: 0.98;
+    -fx-scale-y: 0.98;
+}
+
+/* 次要按鈕（暖焦糖棕） */
+.btn-secondary {
+    -fx-background-color: #9A7456;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+    -fx-background-radius: 9;
+    -fx-padding: 8 16 8 16;
+    -fx-cursor: hand;
+}
+
+.btn-secondary:hover {
+    -fx-background-color: #826045;
+}
+
+.btn-secondary:pressed {
+    -fx-background-color: #6B4E37;
+    -fx-scale-x: 0.98;
+    -fx-scale-y: 0.98;
+}
+
+/* 分類統計區塊：微暖底色 + 虛線／柔和邊框 */
+.summary-box {
+    -fx-background-color: #FAF7F2;
+    -fx-border-color: #E6DFD5;
+    -fx-border-width: 1;
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+    -fx-padding: 14;
+    -fx-font-size: 13.5px;
+    -fx-line-spacing: 5px;
+    -fx-text-fill: #2B2927;
+}
+
+/* 平分結果顯示框：像一張小結算卡 */
+.result-banner {
+    -fx-background-color: #EEF4F0;
+    -fx-border-color: #BFD3C9;
+    -fx-border-width: 1.2;
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+    -fx-padding: 14 16 14 16;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2E5243;
+}
+
+/* 分頁籤（TabPane）美化 */
+.tab-pane .tab-header-area .tab-header-background {
+    -fx-background-color: transparent;
+}
+
+.tab-pane .tab {
+    -fx-background-color: #EAE4DA;
+    -fx-background-radius: 9 9 0 0;
+    -fx-padding: 7 14 7 14;
+    -fx-border-color: transparent;
+}
+
+.tab-pane .tab:selected {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #E6DFD5 #E6DFD5 transparent #E6DFD5;
+    -fx-border-radius: 9 9 0 0;
+}
+
+.tab-pane .tab .tab-label {
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #6E675E;
+}
+
+.tab-pane .tab:selected .tab-label {
+    -fx-text-fill: #242220;
+}
+
+/* 表格（TableView）標題列與選取列美化 */
+.table-view {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #E6DFD5;
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #F4EFE8;
+    -fx-background-radius: 10 10 0 0;
+}
+
+.table-view .column-header {
+    -fx-background-color: transparent;
+    -fx-size: 34px;
+    -fx-border-color: transparent #E6DFD5 #E6DFD5 transparent;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: #3A3632;
+    -fx-font-weight: bold;
+    -fx-font-size: 12.5px;
+}
+
+.table-view .table-row-cell {
+    -fx-cell-size: 30px;
+}
+
+.table-view .table-row-cell:selected {
+    -fx-background-color: #E3EFE9;
+    -fx-text-background-color: #1F3A2E;
+}
